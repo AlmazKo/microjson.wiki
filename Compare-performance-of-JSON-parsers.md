@@ -26,7 +26,12 @@ DslJson    avgt    9  10.579 ± 0.244   us/op
 FastJson   avgt    9  10.728 ± 0.061   us/op
 Gson       avgt    9  11.718 ± 0.325   us/op
 ```
-Test machine: `Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz`
+Test machine: 
+```
+Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz
+Java(TM) SE Runtime Environment (build 14+36-1461)
+Java HotSpot(TM) 64-Bit Server VM (build 14+36-1461, mixed mode, sharing)
+```
 
 ![results](https://github.com/AlmazKo/microjson/blob/master/static/jmh_results.png)
 You can check it yourself: `./gradlew jmh`
