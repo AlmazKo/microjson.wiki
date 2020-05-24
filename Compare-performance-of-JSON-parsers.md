@@ -1,4 +1,4 @@
-Results of parsing of JSON ([example](https://github.com/AlmazKo/microjson/blob/master/src/jmh/resources/tweet.json))
+Results of parsing a tweet ([JSON](https://github.com/AlmazKo/microjson/blob/master/src/jmh/resources/tweet.json))
 
 JSON read as a Tree Object without data binding.
 
